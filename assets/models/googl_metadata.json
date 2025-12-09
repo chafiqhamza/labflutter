@@ -1,0 +1,10 @@
+{
+  "symbol": "GOOGL",
+  "seq_len": 60,
+  "training_samples": 2152,
+  "data_points": 2751,
+  "lstm_final_loss": 0.00019095843890681863,
+  "rnn_final_loss": 0.0003230679430998862,
+  "latest_price": 313.2300109863281,
+  "trained_date": "2025-12-09T16:52:27.572910"
+}
